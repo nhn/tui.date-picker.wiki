@@ -63,17 +63,17 @@
     });
 ```
 
-`defaultHour`, `defaultMinute` : 기본 시간 값
+1. `defaultHour`, `defaultMinute` : 기본 시간 값
 
-`inputElement` : 데이트피커에 주입 하려는 경우에는 input element를 지정하지 않아도 됩니다.
+2. `inputElement` : 데이트피커에 주입 하려는 경우에는 input element를 지정하지 않아도 됩니다.
 
-`hourStep`, `minuteStep` : 시각/분 증가/감소 값을 설정합니다.
+3. `hourStep`, `minuteStep` : 시각/분 증가/감소 값을 설정합니다.
 
-`hourExclusion`, `minuteExclusion` : 배열로 지정합니다. 증가/감소 도중 해당 값이 포함된 경우에는 건너 뜁니다. ex) [11, 13]
+4. `hourExclusion`, `minuteExclusion` : 배열로 지정합니다. 증가/감소 도중 해당 값이 포함된 경우에는 건너 뜁니다. ex) [11, 13]
 
-`showMeridian` : 12시간 형식 AM/PM을 설정합니다.
+5. `showMeridian` : 12시간 형식 AM/PM을 설정합니다.
 
-`position` : 타임피커 엘리먼트의 위치를 지정합니다. 데이트피커에 주입할 땐 설정하지 않습니다.
+6. `position` : 타임피커 엘리먼트의 위치를 지정합니다. 데이트피커에 주입할 땐 설정하지 않습니다.
 
 
 * 참고
