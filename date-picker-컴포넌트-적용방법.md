@@ -17,7 +17,9 @@
 <br>
 2. 캘린더 생성하기
 ```javascript
-    var cal = new ne.component.Calendar($('#layer'));
+    var cal = new ne.component.Calendar({
+        element: '#layer'
+    });
 ```
 <br>
 3. 데이트 피커 생성하기
@@ -25,11 +27,7 @@
     var picker = new ne.component.DatePicker({
             element: '#datePick',
             dateForm: 'yyyy년 mm월 dd일 - ',
-            date: {
-                year: 2015,
-                month: 1,
-                date: 1
-            },
+            date: {year: 2015, month: 1, date: 1},
             startDate: {year:2012, month:1, date:17},
             endDate: {year:2020, month:1, date:17},
             timePicker: new ne.component.TimePicker({
