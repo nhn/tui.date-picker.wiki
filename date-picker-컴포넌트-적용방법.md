@@ -33,7 +33,6 @@
             timePicker: new ne.component.TimePicker({
                 //..options
             })
-        },
-        cal);
+        }, cal);
 ```
 <br>
