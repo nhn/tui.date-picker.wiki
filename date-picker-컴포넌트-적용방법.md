@@ -31,9 +31,11 @@
                 date: 1
             },
             startDate: {year:2012, month:1, date:17},
-            timePicker: new ne.component.TimePicker();
+            endDate: {year:2020, month:1, date:17},
+            timePicker: new ne.component.TimePicker({
+                //..options
+            })
         },
         cal);
 ```
 <br>
-![image](https://github.nhnent.com/github-enterprise-assets/0000/0161/0000/0496/2bdd2aac-03ef-11e5-9a70-ace0f62a1b62.png)
