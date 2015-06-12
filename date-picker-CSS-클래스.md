@@ -6,7 +6,7 @@
 
 [캘린더 컴포넌트](https://github.com/nhnent/fe.component-calendar/)의 클래스 규칙을 그대로 따릅니다.
 
-또한 데이트 피커에서 선택 가능한 날짜들은 옵션에서 지정한 `selectableClass` 클래스가 추가로 등록됩니다.
+또한 데이트 피커에서 선택 가능한 날짜들은 옵션에서 지정한 `selectableClassName` 값이 클래스로 추가 등록됩니다.
 
 ### 타임 피커 클래스
 
