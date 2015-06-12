@@ -50,29 +50,32 @@
 # TimePicker Options
 
 ```javascript
-    var timePicker = datePicker.getTimePicker();
-
-    // 시간 조정
-    timePicker.setHour(13);
-    timePicker.setMinute(30);
-    timePicker.setTime(13, 30);
-
-    // 시간 간격 조정
-    timePicker.setHourStep(2);
-    timePicker.setMinuteStep(2);
-
-    // 제외 시간 지정 및 해제
-    timePicker.addHourExclusion(14);
-    timePicker.addMinuteExclusion(36);
-
-    timePicker.removeHourExclusion(14);
-    timePicker.removeMinuteExclusion(36);
+    var timePicker = new ne.component.TimePicker({
+        defaultHour: 0,
+        defaultMinute: 0,
+        inputElement: '#input',   // 데이트피커에 주입할 땐 인풋 엘리먼트는 설정하지 않아도 됩니다.
+        hourStep: 1,
+        minuteStep: 1,
+        hourExclusion: [],
+        minuteExclusion: [],
+        showMeridian: true,
+        position: {x: 0, y: 0}    // 데이트피커에 주입할 땐 포지션은 설정하지 않습니다.
+    });
 ```
 
-타임피커 객체는 `datePicker.getTimePicker` 메서드로 받을 수 있습니다.
+`defaultHour`, `defaultMinute` : 기본 시간 값
 
-***datepicker가 `open`이 된 상태에서*** `setHour`, `setMinute`, `setTime` 메서드를 통해서 선택한 시간을 조정 할 수 있습니다.
+`inputElement` : 데이트피커에 주입 하려는 경우에는 input element를 지정하지 않아도 됩니다.
 
-`setHourStep`, `setMinuteStep` 메서드를 통해서 타임피커에서 up/down 시에 변경될 값의 차이를 지정할 수 있습니다.
+`hourStep`, `minuteStep` : 시각/분 증가/감소 값을 설정합니다.
 
-`addHourExclusion`, `addMinuteExclusion`, `removeHourExclusion`, `removeMinuteExclusion`을 통해 선택 불가능한 시간을 지정할 수 있고 또 해제 할 수 있습니다.
+`hourExclusion`, 'minuteExclusion` : 배열로 지정합니다. 증가/감소 도중 해당 값이 포함된 경우에는 건너 뜁니다. ex) [`11`, `13`]
+
+`showMeridian` : 12시간 형식 AM/PM을 설정합니다.
+
+`position` : 타임피커 엘리먼트의 위치를 지정합니다. 데이트피커에 주입할 땐 설정하지 않습니다.
+
+
+* 참고
+  데이트피커에 주입된 경우,
+  ***datepicker가 `open`이 된 상태에서*** `setHour`, `setMinute`, `setTime` 메서드를 통해서 선택한 시간을 조정 할 수 있습니다.
