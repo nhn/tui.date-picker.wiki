@@ -1,14 +1,15 @@
 # DatePicker Options
 ```javascript
     var datePicker = new DatePicker({
-        element: document.getElementById('input-datepicker'),
+        element: '#input-datepicker',
         dateForm: 'yyyy년 mm월 dd일',
         date: {
             year: 2015,
             month: 5,
             date: 26
         },
-        selectableClass: 'mySelectableClass',
+        selectableClassName: 'mySelectableClass',
+        selectedClassName: 'selected',
         startDate: {
             year: 2014,
             month: 5,
@@ -19,7 +20,9 @@
             month: 5,
             date: 27
         },
-        withTimePicker: true
+        openers: [],
+        pos: {x: 100, y: 100, zIndex: 9999},
+        timePicker: new ne.component.TimePicker()
     }, cal);
 ```
 
@@ -29,13 +32,19 @@
 
 3. `date`: 기본값 날짜를 지정합니다. 지정하지 않으면 오늘 날짜 입니다.
 
-5. `selectableClass`: 선택 가능한 날짜에 입힐 css 클래스를 지정합니다. 지정하지 않으면 'selectableClass'입니다.
+5. `selectableClassName`: 선택 가능한 날짜에 입힐 css 클래스를 지정합니다. 지정하지 않으면 'selectableClass'입니다.
 
-6. `startDate`: 선택 가능한 날짜의 시작 날짜를 지정합니다. 해당 날짜의 다음 날짜부터 선택할 수 있습니다. 지정하지 않으면 1900년 1월 1일 입니다.
+6. `selectedClassName`: 
 
-7. `endDate`: 선택 가능한 날짜의 마지막 날짜를 지정합니다. 해당 날짜의 이전 날짜까지 선택할 수 있습니다. 지정하지 않으면 3000년 1월 1일 입니다.
+7. `startDate`: 선택 가능한 날짜의 시작 날짜를 지정합니다. 해당 날짜의 다음 날짜부터 선택할 수 있습니다. 지정하지 않으면 1900년 1월 1일 입니다.
 
-8. `withTimePicker`: 타임 피커를 생성할지 여부를 결정합니다. 지정하지 않으면 false입니다.
+8. `endDate`: 선택 가능한 날짜의 마지막 날짜를 지정합니다. 해당 날짜의 이전 날짜까지 선택할 수 있습니다. 지정하지 않으면 3000년 1월 1일 입니다.
+
+9. `openers`:
+
+10. `pos`:
+
+11. `timePicker`: 타임피커 객체를 주입합니다.
 
 ---
 # TimePicker Options
@@ -61,6 +70,8 @@
 ```
 
 타임피커 객체는 `datePicker.getTimePicker` 메서드로 받을 수 있습니다.
+
+***datepicker가 `open`이 된 상태에서***
 
 `setHour`, `setMinute`, `setTime` 메서드를 통해서 선택한 시간을 조정 할 수 있습니다.
 
