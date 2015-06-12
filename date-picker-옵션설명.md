@@ -71,9 +71,7 @@
 
 타임피커 객체는 `datePicker.getTimePicker` 메서드로 받을 수 있습니다.
 
-***datepicker가 `open`이 된 상태에서***
-
-`setHour`, `setMinute`, `setTime` 메서드를 통해서 선택한 시간을 조정 할 수 있습니다.
+***datepicker가 `open`이 된 상태에서*** `setHour`, `setMinute`, `setTime` 메서드를 통해서 선택한 시간을 조정 할 수 있습니다.
 
 `setHourStep`, `setMinuteStep` 메서드를 통해서 타임피커에서 up/down 시에 변경될 값의 차이를 지정할 수 있습니다.
 
