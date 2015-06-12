@@ -69,7 +69,7 @@
 
 `hourStep`, `minuteStep` : 시각/분 증가/감소 값을 설정합니다.
 
-`hourExclusion`, 'minuteExclusion` : 배열로 지정합니다. 증가/감소 도중 해당 값이 포함된 경우에는 건너 뜁니다. ex) [`11`, `13`]
+`hourExclusion`, `minuteExclusion` : 배열로 지정합니다. 증가/감소 도중 해당 값이 포함된 경우에는 건너 뜁니다. ex) [`11`, `13`]
 
 `showMeridian` : 12시간 형식 AM/PM을 설정합니다.
 
