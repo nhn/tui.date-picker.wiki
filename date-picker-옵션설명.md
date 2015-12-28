@@ -5,21 +5,19 @@
         dateForm: 'yyyy년 mm월 dd일',
         date: {
             year: 2015,
-            month: 5,
-            date: 26
+            month: 11,
+            date: 17
         },
         selectableClassName: 'mySelectableClass',
         selectedClassName: 'selected',
-        startDate: {
-            year: 2014,
-            month: 5,
-            date: 25
-        },
-        endDate: {
-            year: 2016,
-            month: 5,
-            date: 27
-        },
+        selectableRanges: [
+            [{year: 2015, month: 11, date: 17}, {year: 2016, month: 2, date: 15}],
+            [{year: 2016, month: 4, date: 3}, {year: 2016, month:5, date: 1}],
+            [{year: 2016, month: 3, date: 5}, {year: 2016, month:3, date: 17}],
+            [{year: 2016, month: 2, date: 24}, {year: 2016, month:2, date: 26}]
+        ],
+        showAlways: true,
+        useTouchEvent: true,
         openers: [],
         pos: {x: 100, y: 100, zIndex: 9999},
         timePicker: new ne.component.TimePicker()
@@ -32,19 +30,17 @@
 
 3. `date`: 기본값 날짜를 지정합니다. 지정하지 않으면 오늘 날짜 입니다.
 
-5. `selectableClassName`: 선택 가능한 날짜에 입힐 css 클래스를 지정합니다. 지정하지 않으면 'selectableClass'입니다.
+5. `selectableClassName`: 선택 가능한 날짜에 입힐 css 클래스를 지정합니다. 지정하지 않으면 'selectable'입니다.
 
-6. `selectedClassName`: 
+6. `selectedClassName`: 선택된 날짜에 입힐 css 클래스를 지정합니다. 지정하지 않으면 'selected'입니다.
 
-7. `startDate`: 선택 가능한 날짜의 시작 날짜를 지정합니다. 해당 날짜의 다음 날짜부터 선택할 수 있습니다. 지정하지 않으면 1900년 1월 1일 입니다.
+7. `selectableRanges`: 선택 가능한 날짜의 범위들을 등록할 수 있습니다. 각 범위들은 `[시작날짜, 끝날짜]`로 구성됩니다. range가 비었을 경우 1970년 ~ 2999년까지 기본 범위로 설정됩니다.
 
-8. `endDate`: 선택 가능한 날짜의 마지막 날짜를 지정합니다. 해당 날짜의 이전 날짜까지 선택할 수 있습니다. 지정하지 않으면 3000년 1월 1일 입니다.
+8. `openers`: 오픈 버튼을 등록합니다. 배열로 등록을 하여야 합니다. ex) `['#btn1', '#btn2']`
 
-9. `openers`: 오픈 버튼을 등록합니다. 배열로 등록을 하여야 합니다. ex) `['#btn1', '#btn2']`
+9. `pos`: 레이어의 위치값 및 zindex를 지정합니다. ex) `{x: 100, y: 100, zIndex: 8888}`
 
-10. `pos`: 레이어의 위치값 및 zindex를 지정합니다. ex) `{x: 100, y: 100, zIndex: 8888}`
-
-11. `timePicker`: 타임피커 객체를 주입합니다.
+10. `timePicker`: 타임피커 객체를 주입합니다.
 
 ---
 # TimePicker Options
