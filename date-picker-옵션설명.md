@@ -1,3 +1,5 @@
+# Version 1.2.0
+
 # DatePicker Options
 ```javascript
     var datePicker = new DatePicker({
