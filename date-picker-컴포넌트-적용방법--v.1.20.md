@@ -27,9 +27,14 @@
     var picker = new ne.component.DatePicker({
             element: '#datePick',
             dateForm: 'yyyy년 mm월 dd일 - ',
-            date: {year: 2015, month: 1, date: 1},
-            startDate: {year:2012, month:1, date:17},
-            endDate: {year:2020, month:1, date:17},
+            date: {year: 2015, month: 11, date: 17},
+            selectableRanges: [
+                [{year: 2015, month: 11, date: 17}, {year: 2016, month: 2, date: 15}],
+                [{year: 2016, month: 4, date: 3}, {year: 2016, month:5, date: 1}],
+                [{year: 2016, month: 3, date: 5}, {year: 2016, month:3, date: 17}],
+                [{year: 2016, month: 2, date: 24}, {year: 2016, month:2, date: 26}]
+            ],
+            showAlways: true
             timePicker: new ne.component.TimePicker({
                 //..options
             })
