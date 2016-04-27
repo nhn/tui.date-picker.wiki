@@ -5,7 +5,7 @@
 * Dependencies
   * More than<br>
     - [`jquery 1.8.3`](http://jquery.com/)<br>
-    - [`code-snippet 1.0.2`](https://github.com/nhnent/fe.code-snippet/)<br>
+    - [`code-snippet 1.0.4`](https://github.com/nhnent/fe.code-snippet/)<br>
     - [`calendar 1.1.0`](https://github.com/nhnent/fe.component-calendar)
 
 * You should create the Calendar instance first.<br>
