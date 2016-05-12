@@ -37,7 +37,7 @@
                 [{year: 2016, month: 2, date: 24}, {year: 2016, month:2, date: 26}]
             ],
             showAlways: true
-            timePicker: new ne.component.TimePicker({
+            timePicker: new tui.component.TimePicker({
                 //..options
             })
         }, cal);
