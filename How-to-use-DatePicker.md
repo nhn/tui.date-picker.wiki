@@ -26,14 +26,14 @@
 <br>
 2. Create Calendar instance.
 ```javascript
-    var cal = new ne.component.Calendar({
+    var cal = new tui.component.Calendar({
         element: '#layer'
     });
 ```
 <br>
 3. Create DatePicker instance.
 ```javascript
-    var picker = new ne.component.DatePicker({
+    var picker = new tui.component.DatePicker({
             element: '#datePick',
             dateForm: 'yyyy, mm, dd - ', // ex) "2015, 01, 12 - 00:00"
             date: {year: 2015, month: 11, date: 17},
@@ -45,7 +45,7 @@
             ],
             showAlways: false,
             useTouchEvent: true,
-            timePicker: new ne.component.TimePicker({
+            timePicker: new tui.component.TimePicker({
                 //..TimePicker options
             })
         }, cal);
