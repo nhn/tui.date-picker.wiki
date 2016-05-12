@@ -19,14 +19,14 @@
 <br>
 2. 캘린더 생성하기
 ```javascript
-    var cal = new ne.component.Calendar({
+    var cal = new tui.component.Calendar({
         element: '#layer'
     });
 ```
 <br>
 3. 데이트 피커 생성하기
 ```javascript
-    var picker = new ne.component.DatePicker({
+    var picker = new tui.component.DatePicker({
             element: '#datePick',
             dateForm: 'yyyy년 mm월 dd일 - ',
             date: {year: 2015, month: 11, date: 17},
