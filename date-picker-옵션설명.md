@@ -21,7 +21,7 @@
         showAlways: false,
         useTouchEvent: true,
         openers: [],
-        pos: {x: 100, y: 100, zIndex: 9999},
+        pos: {left: 100, top: 100, zIndex: 9999},
         timePicker: new ne.component.TimePicker()
     }, cal);
 ```
@@ -44,7 +44,7 @@
 
 10. `openers`: 오픈 버튼을 등록합니다. 배열로 등록을 하여야 합니다. ex) `['#btn1', '#btn2']`
 
-11. `pos`: 레이어의 위치값 및 zindex를 지정합니다. ex) `{x: 100, y: 100, zIndex: 8888}`
+11. `pos`: 레이어의 위치값 및 zindex를 지정합니다. ex) `{left: 100, top: 100, zIndex: 8888}`
 
 12. `timePicker`: 타임피커 객체를 주입합니다.
 
