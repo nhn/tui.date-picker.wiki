@@ -1,4 +1,4 @@
-                                                          Version 1.2.0
+                                                          Version 1.3.1
 
 # DatePicker Options
 ```javascript
@@ -22,7 +22,7 @@
         useTouchEvent: true,
         openers: [],
         pos: {left: 100, top: 100, zIndex: 9999},
-        timePicker: new ne.component.TimePicker()
+        timePicker: new tui.component.TimePicker()
     }, cal);
 ```
 
@@ -52,7 +52,7 @@
 # TimePicker Options
 
 ```javascript
-    var timePicker = new ne.component.TimePicker({
+    var timePicker = new tui.component.TimePicker({
         defaultHour: 0,
         defaultMinute: 0,
         inputElement: '#input',   // 데이트피커에 주입할 땐 인풋 엘리먼트는 설정하지 않아도 됩니다.
