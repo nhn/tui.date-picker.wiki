@@ -4,7 +4,7 @@
 ```javascript
     var datePicker = new DatePicker({
         element: '#input-datepicker',
-        dateForm: 'yyyy년 mm월 dd일',
+        dateFormat: 'yyyy년 mm월 dd일', // v1.4.0 updated
         date: {
             year: 2015,
             month: 11,
@@ -28,7 +28,7 @@
 
 1. `element`: 인풋 엘리먼트를 지정합니다.
 
-2. `dateForm`: 날짜 표현 형식을 지정합니다.(yyyy/yy/y/dd/d/mm/m) 지정하지 않으면 'yyyy-mm-dd'입니다.
+2. `dateFormat`: 날짜 표현 형식을 지정합니다.(yyyy/yy/y/dd/d/mm/m) 지정하지 않으면 'yyyy-mm-dd'입니다.
 
 3. `date`: 기본값 날짜를 지정합니다. 지정하지 않으면 오늘 날짜 입니다.
 
