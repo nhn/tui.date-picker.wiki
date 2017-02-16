@@ -1,6 +1,8 @@
+# *Deprecated*
+
                                                           Version 1.2.0
 
-# Getting started
+## Getting started
 
 * Dependencies
   * More than<br>
