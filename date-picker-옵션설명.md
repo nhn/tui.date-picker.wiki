@@ -1,6 +1,7 @@
+# Deprecated
                                                           Version 1.3.1
 
-# DatePicker Options
+## DatePicker Options
 ```javascript
     var datePicker = new DatePicker({
         element: '#input-datepicker',
