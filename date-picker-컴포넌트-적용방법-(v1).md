@@ -2,7 +2,7 @@
 
                                                           Version 1.2.0
 
-# DatePicker 적용 방법
+## DatePicker 적용 방법
 
 * Dependencies : [`jquery 1.8.3`](http://jquery.com/)이상, [`code-snippet 1.0.2`](https://github.com/nhnent/fe.code-snippet/) 이상, [`calendar 1.1.0`](https://github.com/nhnent/fe.component-calendar) 이상이 요구됩니다.
 * 캘린더가 먼저 생성되어 있어야 합니다.
