@@ -1,4 +1,4 @@
-# Deprecated
+# *Deprecated*
                                                           Version 1.3.1
 
 ## DatePicker Options
