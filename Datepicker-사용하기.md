@@ -14,9 +14,9 @@
 </head>
 <body>
     ....
-    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/1.8.3/jquery.min.js"></script>
-    <script type="text/javascript" src="https://cdn.rawgit.com/nhnent/tui.code-snippet/1.2.1/code-snippet.js"></script>
-    <script type="text/javascript" src="../dist/tui-component-datepicker.js"></script>
+    <script type="text/javascript" src="jquery.min.js"></script>
+    <script type="text/javascript" src="code-snippet.js"></script>
+    <script type="text/javascript" src="tui-component-datepicker.min.js"></script>
     ....
 </body>
 </html>
