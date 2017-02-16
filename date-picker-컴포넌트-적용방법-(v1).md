@@ -1,3 +1,5 @@
+# Deprecated
+
                                                           Version 1.2.0
 
 # DatePicker 적용 방법
