@@ -53,19 +53,19 @@
 ### Date-Time text format
 |Format|Desc|Example|
 |---|---|---|
-|yyyy/YYYY|Full Year|2016, 2017, 2018, ...|
-|y/yy/Y/YY|Year|16, 17, 18, ...|
-|M|||
-|MM|||
-|MMM|||
-|MMMM|||
-|d|||
-|dd|||
-|D|||
-|DD|||
-|h/H|||
-|hh/HH|||
-|m|||
-|mm|||
-|A|||
-|a|||
+|yyyy / YYYY|Year|2016, 2017, 2018, ...|
+|y / yy / Y / YY|Year|16, 17, 18, ...|
+|M|Month|1, 2, 3, ...|
+|MM|Month|01, 02, 03, ...|
+|MMM|Month - Str|Jan, Feb, Mar, ...|
+|MMMM|Month - Str|January, February, March, ...|
+|d|Day in month|1, 2, 3, ...|
+|dd|Day in month|01, 02, 03, ...|
+|D|Day in week - Str|Sun, Mon, Tue, ...|
+|DD|Day in week - Str|Sunday, Monday, Tuesday, ...|
+|h/H|Hour|1, 2, 3, ...|
+|hh/HH|Hour|01, 02, 03, ...|
+|m|Minute|1, 2, 3, ...|
+|mm|Minute|01, 02, 03, ...|
+|A|Meridiem-Uppercase|'AM', 'PM'|
+|a|Meridiem-Lowercase|'am', 'pm'|
