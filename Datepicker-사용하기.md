@@ -3,8 +3,8 @@
 ## Datepicker
 
 ### 1. CSS / Script 로드
-* Script - jQuery 1.8.3 이상
-* Script - tui-code-snippet 1.2.1 이상
+* Script - [jQuery](https://github.com/jquery/jquery) 1.8.3 이상
+* Script - [tui-code-snippet](https://github.com/nhnent/tui.code-snippet) 1.2.1 이상
 
 ```html
 <html>
