@@ -37,4 +37,5 @@ var datepicker = new tui.component.Datepicker('#datepicker-wrapper', {
 ```
 
 ### 4. More..
-See the API, options, examples in [API Page](https://nhnent.github.io/tui.component.date-picker/latest).
+* [API & Examples](https://nhnent.github.io/tui.component.date-picker/latest)
+* [Wiki - Options](https://github.com/nhnent/tui.component.date-picker/wiki/Options)
