@@ -37,4 +37,5 @@ var datepicker = new tui.component.Datepicker('#datepicker-wrapper', {
 ```
 
 ### 4. 좀 더 알아보기
-[API 페이지](https://nhnent.github.io/tui.component.date-picker/latest)에서 Datepicker의 API와 옵션, Examples를 참고한다.
+* [API & Examples](https://nhnent.github.io/tui.component.date-picker/latest)
+* [Wiki - Options](https://github.com/nhnent/tui.component.date-picker/wiki/Options)
