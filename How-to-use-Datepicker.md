@@ -3,8 +3,8 @@
 ## Datepicker
 
 ### 1. Load css/scripts
-* Script - jQuery v1.8.3 or later
-* Script - tui-code-snippet v1.2.1 or later
+* Script - [jQuery](https://github.com/jquery/jquery) 1.8.3 or later
+* Script - [tui-code-snippet](https://github.com/nhnent/tui.code-snippet) 1.2.1 or later
 
 ```html
 <html>
