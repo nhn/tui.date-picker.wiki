@@ -5,4 +5,4 @@
 
 ### Etc.
 
-* [v3.0.0 Migration Guide]()
+* [v3.0.0 Migration Guide](https://github.com/nhnent/tui.date-picker/wiki/v3.0.0-Migration-Guide)
