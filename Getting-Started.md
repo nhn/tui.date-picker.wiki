@@ -18,7 +18,7 @@
 </html>
 ```
 
-### 2. Write a wrapper element to create datepicker
+### 2. Write a wrapper element
 
 ```html
 <div id="datepicker-wrapper"></div>
