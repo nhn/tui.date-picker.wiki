@@ -1,7 +1,7 @@
 ### Tutorials
 
 #### English
-* [Getting Started](https://github.com/nhnent/tui.date-picker/wiki/How-to-use-Datepicker)
+* [Getting Started](https://github.com/nhnent/tui.date-picker/wiki/Getting-Started)
 * [Options](https://github.com/nhnent/tui.date-picker/wiki/Options)
 * [v3.0.0 Migration Guide](https://github.com/nhnent/tui.date-picker/wiki/v3.0.0-Migration-Guide)
   
