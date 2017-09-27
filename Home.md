@@ -1,7 +1,7 @@
 ### Basics
 
 * [Getting Started](https://github.com/nhnent/tui.date-picker/wiki/Getting-Started)
-* [Options](https://github.com/nhnent/tui.component.date-picker/wiki/Options)
+* [Options](https://github.com/nhnent/tui.date-picker/wiki/Options)
 
 ### Etc.
 
